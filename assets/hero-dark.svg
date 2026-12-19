@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-labelledby="hero-title hero-desc" font-family="Helvetica, Arial, 'Noto Sans', 'Segoe UI', sans-serif">
+  <title id="hero-title">Yufei Li — @yufeiminds</title>
+  <desc id="hero-desc">Animated profile header for Yufei Li (@yufeiminds), AAIF Shenzhen Co-Organizer. Developer tools for the AI era.</desc>
+  <style>
+    .grid-drift {{ animation: gridDrift 14s linear infinite; }}
+    @keyframes gridDrift {{ from {{ transform: translate(0, 0); }} to {{ transform: translate(32px, 32px); }} }}
+    .glow {{ transform-origin: 760px 72px; animation: glowPulse 6s ease-in-out infinite alternate; }}
+    @keyframes glowPulse {{ from {{ opacity: .62; transform: scale(.94); }} to {{ opacity: 1; transform: scale(1.06); }} }}
+    .emblem {{ animation: emblemFloat 5.8s ease-in-out infinite; }}
+    .emblem .badge {{ filter: drop-shadow(0 7px 18px rgba(139,92,246,0.45)); }}
+    @keyframes emblemFloat {{ 0%, 100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-3px); }} }}
+    .fade-in {{ animation: fadeUp .8s cubic-bezier(.2, .8, .2, 1) both; }}
+    .d1 {{ animation-delay: .10s; }}
+    .d2 {{ animation-delay: .22s; }}
+    .d3 {{ animation-delay: .50s; }}
+    .d4 {{ animation-delay: .68s; }}
+    @keyframes fadeUp {{ from {{ opacity: 0; transform: translateY(12px); }} to {{ opacity: 1; transform: translateY(0); }} }}
+    .underline {{ transform-box: fill-box; transform-origin: left center; animation: underlineGrow .9s .35s cubic-bezier(.2, .8, .2, 1) both; }}
+    @keyframes underlineGrow {{ from {{ transform: scaleX(0); }} to {{ transform: scaleX(1); }} }}
+    .caret {{ animation: blink 1.05s steps(1) infinite; }}
+    @keyframes blink {{ 50% {{ opacity: 0; }} }}
+    .pulse-dot {{ transform-box: fill-box; transform-origin: center; animation: dotPulse 2.4s ease-out infinite; }}
+    @keyframes dotPulse {{ 0% {{ opacity: 1; transform: scale(1); }} 70% {{ opacity: .35; transform: scale(1.9); }} 100% {{ opacity: .35; transform: scale(1); }} }}
+    .orbit-slow {{ transform-origin: 752px 176px; animation: orbitSpin 46s linear infinite; }}
+    @keyframes orbitSpin {{ to {{ transform: rotate(360deg); }} }}
+    .dash {{ animation: dashMove 18s linear infinite; }}
+    @keyframes dashMove {{ to {{ stroke-dashoffset: -240; }} }}
+    .node {{ transform-box: fill-box; transform-origin: center; animation: nodePulse 4.2s ease-in-out infinite; }}
+    .n1 {{ animation-delay: 0s; }}
+    .n2 {{ animation-delay: -1.4s; }}
+    .n3 {{ animation-delay: -2.6s; }}
+    .n0 {{ animation-delay: -.7s; }}
+    @keyframes nodePulse {{ 0%, 100% {{ opacity: .55; transform: scale(.9); }} 50% {{ opacity: 1; transform: scale(1.15); }} }}
+    .ring {{ transform-box: fill-box; transform-origin: center; animation: ringOut 4.2s ease-out infinite; }}
+    @keyframes ringOut {{ 0% {{ opacity: .55; transform: scale(.65); }} 100% {{ opacity: 0; transform: scale(2); }} }}
+    @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
+  </style>
+  <defs>
+    <clipPath id="card-clip"><rect width="920" height="300" rx="18"/></clipPath>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0A0C"/>
+      <stop offset="1" stop-color="#111018"/>
+    </linearGradient>
+    <radialGradient id="violet-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tech-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8B5CF6" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="badge-grad" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B59CFF"/>
+      <stop offset="0.52" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="name-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#DCD4F7"/>
+    </linearGradient>
+    <linearGradient id="underline-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="920" height="300" fill="url(#bg-grad)"/>
+    <g class="grid-drift">
+      <rect x="-64" y="-64" width="1100" height="440" fill="url(#tech-grid)" opacity="0.15"/>
+    </g>
+    <circle class="glow" cx="760" cy="72" r="205" fill="url(#violet-glow)"/>
+    <circle cx="64" cy="276" r="140" fill="url(#violet-glow)" opacity=".28"/>
+  </g>
+
+  <!-- Personal node constellation -->
+  <g clip-path="url(#card-clip)" fill="none">
+    <g class="orbit-slow">
+      <ellipse cx="752" cy="176" rx="96" ry="36" transform="rotate(-18 752 176)" stroke="#8B5CF6" stroke-opacity="0.46" stroke-width="1" stroke-dasharray="3 7"/>
+      <ellipse cx="752" cy="176" rx="74" ry="54" transform="rotate(24 752 176)" stroke="#8B5CF6" stroke-opacity=".22" stroke-width="1"/>
+    </g>
+    <g stroke="#8B5CF6" stroke-opacity="0.46" stroke-width="1">
+      <path class="dash" d="M610 150 L676 118 L752 176 L830 140 L862 212 L782 248 L676 230 Z" stroke-dasharray="4 8"/>
+      <path d="M610 150 L676 230 M752 176 L782 248 M676 118 L752 176 M830 140 L782 248" opacity=".65"/>
+    </g>
+    <circle class="ring" cx="752" cy="176" r="15" stroke="#8B5CF6" stroke-opacity=".5"/>
+    <g fill="#A78BFA">
+      <circle class="node n1" cx="610" cy="150" r="4.5"/>
+      <circle class="node n2" cx="676" cy="118" r="3.5"/>
+      <circle class="node n0" cx="752" cy="176" r="7"/>
+      <circle class="node n3" cx="830" cy="140" r="4"/>
+      <circle class="node n2" cx="862" cy="212" r="3.5"/>
+      <circle class="node n1" cx="782" cy="248" r="4.5"/>
+      <circle class="node n3" cx="676" cy="230" r="3.5"/>
+    </g>
+  </g>
+
+  <!-- Personal mark + handle -->
+  <g class="fade-in d1">
+    <g class="emblem">
+      <rect class="badge" x="54" y="42" width="52" height="52" rx="15" fill="url(#badge-grad)"/>
+      <path d="M69 55 L80 69 L91 55" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M80 69 V79" fill="none" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/>
+      <circle cx="80" cy="85" r="3.2" fill="#FFFFFF"/>
+    </g>
+    <text x="122" y="63" font-size="18" font-weight="650" fill="#F1EEFA" letter-spacing=".2">@yufeiminds</text>
+    <text x="122" y="83" font-size="10.2" font-weight="600" fill="#8F8A9E" letter-spacing="2.1">SOFTWARE ENGINEER · DEVELOPER TOOLS</text>
+  </g>
+
+  <!-- AAIF Shenzhen status pill -->
+  <g class="fade-in d2">
+    <rect x="636" y="49" width="230" height="34" rx="17" fill="#141319" stroke="#46386B"/>
+    <circle class="pulse-dot" cx="655" cy="66" r="3.4" fill="#A78BFA"/>
+    <text x="667" y="70.5" font-size="11.5" font-weight="600" fill="#D6C9FA" letter-spacing=".1">AAIF Shenzhen Co-Organizer</text>
+  </g>
+
+  <!-- Name + tagline -->
+  <g class="fade-in d2">
+    <text x="54" y="177" font-size="62" font-weight="700" fill="url(#name-grad)" letter-spacing="-1.8">Yufei Li</text>
+    <rect class="underline" x="56" y="191" width="122" height="4" rx="2" fill="url(#underline-grad)"/>
+  </g>
+  <text class="fade-in d3" x="56" y="232" font-size="19" font-weight="450" fill="#C9C4D8">Developer tools for the AI era<tspan class="caret" fill="#A78BFA"> ▍</tspan></text>
+
+  <!-- Focus chips -->
+  <g class="fade-in d4">
+    <g transform="translate(56, 252)">
+      <rect width="131" height="30" rx="8" fill="#141319" stroke="#2E2A3A"/>
+      <text x="14" y="19.5" font-size="12.5" font-weight="500" fill="#CFC8E3">Developer tools</text>
+    </g>
+    <g transform="translate(197, 252)">
+      <rect width="96" height="30" rx="8" fill="#141319" stroke="#2E2A3A"/>
+      <text x="14" y="19.5" font-size="12.5" font-weight="500" fill="#CFC8E3">Agentic AI</text>
+    </g>
+    <g transform="translate(303, 252)">
+      <rect width="166" height="30" rx="8" fill="#141319" stroke="#2E2A3A"/>
+      <text x="14" y="19.5" font-size="12.5" font-weight="500" fill="#CFC8E3">Platform engineering</text>
+    </g>
+  </g>
+
+  <rect x=".5" y=".5" width="919" height="299" rx="17.5" fill="none" stroke="#2A2732"/>
+</svg>

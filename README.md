@@ -1,8 +1,16 @@
-### Hi, this is @yufeiminds 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-dark.svg" width="100%" alt="Yufei Li (@yufeiminds) — AAIF Shenzhen Co-Organizer. Developer tools for the AI era.">
+  </picture>
+</p>
 
-![](https://komarev.com/ghpvc/?username=yufeiminds&style=flat-square)
-[![](https://img.shields.io/github/followers/yufeiminds?label=follow&style=social)](https://github.com/yufeiminds)
-[![](https://img.shields.io/badge/blog-yufeiminds.com-blue?style=flat-square&logo=battledotnet)](https://yufeiminds.com)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yufeiminds&style=flat-square" alt="Profile views">
+  <a href="https://github.com/yufeiminds"><img src="https://img.shields.io/github/followers/yufeiminds?label=follow&style=social" alt="GitHub followers"></a>
+  <a href="https://yufeiminds.com"><img src="https://img.shields.io/badge/blog-yufeiminds.com-blue?style=flat-square&logo=battledotnet" alt="Blog: yufeiminds.com"></a>
+</p>
 
 I am a software engineer focused on developer tools and the agentic AI ecosystem.
 
@@ -44,6 +52,16 @@ There are two WeChat official accounts I publish:
 - Organized the Open Source Bazaar at the 2023 China Open Source Conference Shanghai station.
 - Helped friends build the China Localized Channel of [Platform Engineering Community](https://platformengineering.org/).
 - Organized China's early unofficial Terraform/Packer community (now discontinued).
+
+## Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
+    <img src="./profile-3d-contrib/profile-green-animate.svg" width="86%" alt="Yufei Li's 3D contribution graph">
+  </picture>
+</p>
 
 ## Connect
 
