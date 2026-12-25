@@ -43,4 +43,4 @@ Finally, I stay active across open-source communities and enjoy organizing commu
 
 ---
 
-Contact me with the id `@yufeiminds` on CNCF / Apache Slack. Feel free.
+Contact me as `@yufeiminds` on XaC Labs [Discord](https://discord.gg/QxAF6M3Sv) or via [email](mailto:yufeiminds@gmail.com). Feel free.

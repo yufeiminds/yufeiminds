@@ -53,4 +53,4 @@
 
 ---
 
-欢迎在 CNCF / Apache Slack 通过 `@yufeiminds` 找到我，随时交流。
+欢迎在 XaC Labs 的 [Discord](https://discord.gg/QxAF6M3Sv) 或者[邮件](mailto:yufeiminds@gmail.com) `@yufeiminds` 找到我，随时交流。
